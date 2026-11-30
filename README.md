@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/janiyabautista613/ai-excuse-oneliner/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/janiyabautista613/ai-excuse-oneliner/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+
 # The Funniest Excuse an AI Ever Gave
 
 Entry for the [make.fun](https://make.fun/c/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106) bounty — $2, 1 place.
