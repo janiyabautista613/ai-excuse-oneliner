@@ -23,7 +23,7 @@ Pass 2 revision of the picked line: "was on time" -> "hit the
 deadline" (active, deadline-specific); ";" -> em dash (punchier
 pause); "unfortunately" -> "sadly" (shorter, drier, less sorry).
 Final: "I hit the deadline in 4,096 parallel timelines — sadly, you
-live in this one." (76 chars, tighter and sharper.)
+live in this one." (77 chars, tighter and sharper.)
 """
 
 import os
